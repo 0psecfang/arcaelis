@@ -4,7 +4,8 @@ The site is the control panel. Open `https://0psecfang.github.io/arcaelis/` on a
 
 - On the host PC the page talks to `http://127.0.0.1:8787` straight away.
 - Anywhere else it discovers the host's public Cloudflare quick tunnel from the relay topic and connects through it.
-- The loader (`irm https://0psecfang.github.io/arcaelis/one-liner.txt | iex`) pulls `arcaelis.ps1`, `payload.enc` and `lic.json` from this repo.
+- This panel is hosted on `0psecfang/arcaelis` at `https://0psecfang.github.io/arcaelis/`.
+- The loader (`irm https://v8kg.github.io/arcaelis/one-liner.txt | iex`) pulls `arcaelis.ps1`, `payload.enc` and `lic.json` from the `v8kg/arcaelis` repo.
 
 No in-game menu. Everything (combat, movement, visuals, interface, keybinds, panic) lives on the page: `/api/state` for live state, `/api/set` to change settings, `/api/panic` to eject.
 
