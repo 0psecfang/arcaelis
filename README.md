@@ -12,3 +12,5 @@ No in-game menu. Everything (combat, movement, visuals, interface, keybinds, pan
 `index.html` here is embedded into the core DLL byte for byte by `python build_fileless.py --deploy-pages`.
 
 Triggerbot: the site switch turns it on in `Always` mode; picking `Hold` or `Toggle` with a key (default Mouse4 Hold) lets the keybind drive it instead.
+
+HWID lock: the panel stays hidden until you enter this PC's HWID (`Get-LocalHwid` / shown by the loader). The host verifies it on `/api/auth` and only then answers `/api/state`, `/api/set`, `/api/panic`.
