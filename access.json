@@ -1,6 +1,8 @@
 {
   "owner": "4AC4AF4F3E60B499E3396C0A26B2BB056F9EE1D88B08C57BF0D7A5234A04AF65",
   "whitelist": [],
-  "blacklist": [],
-  "updated": 1798830052
+  "blacklist": [
+    "392062921003499520"
+  ],
+  "updated": 1798830056
 }
