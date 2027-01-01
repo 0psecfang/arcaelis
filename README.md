@@ -14,3 +14,5 @@ No in-game menu. Everything (combat, movement, visuals, interface, keybinds, pan
 Triggerbot: the site switch turns it on in `Always` mode; picking `Hold` or `Toggle` with a key (default Mouse4 Hold) lets the keybind drive it instead.
 
 HWID lock: the panel stays hidden until you enter this PC's HWID (`Get-LocalHwid` / shown by the loader). The host verifies it on `/api/auth` and only then answers `/api/state`, `/api/set`, `/api/panic`.
+
+Access entries accept 64-hex HWIDs or Discord user IDs. The loader records the local Discord account ID found on the PC; whitelisted IDs get through to the quiz, blacklisted IDs stay hidden.
