@@ -2,5 +2,7 @@
   "owner": "4AC4AF4F3E60B499E3396C0A26B2BB056F9EE1D88B08C57BF0D7A5234A04AF65",
   "whitelist": [],
   "blacklist": [],
-  "updated": 1798832756
+  "updated": 1798849499,
+  "repo_whitelist": [],
+  "repo_blacklist": []
 }
