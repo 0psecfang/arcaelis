@@ -3,8 +3,10 @@
   "whitelist": [
     "536227983208349706"
   ],
-  "blacklist": [],
+  "blacklist": [
+    "DD949D99757FFF09B1DFB1252B2B94234BF4B22664AEF0ECCD38045DEADB172C"
+  ],
   "repo_whitelist": [],
   "repo_blacklist": [],
-  "updated": 1798857776
+  "updated": 1798858639
 }
